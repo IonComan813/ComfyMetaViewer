@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ComfyMetaViewer", "App\ComfyMetaViewer.csproj", "{76F65A5A-B2F5-47FF-8CCE-B6E4FDD4EBB0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ComfyMetaViewer.Core", "Core\ComfyMetaViewer.Core.csproj", "{A712B8FA-3577-4AAA-8EF0-B839B61C0CFA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreTests", "Tests\CoreTests.csproj", "{40D87648-6BA0-47BD-AD9E-D71F8BA4C22D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76F65A5A-B2F5-47FF-8CCE-B6E4FDD4EBB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76F65A5A-B2F5-47FF-8CCE-B6E4FDD4EBB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76F65A5A-B2F5-47FF-8CCE-B6E4FDD4EBB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76F65A5A-B2F5-47FF-8CCE-B6E4FDD4EBB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A712B8FA-3577-4AAA-8EF0-B839B61C0CFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A712B8FA-3577-4AAA-8EF0-B839B61C0CFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A712B8FA-3577-4AAA-8EF0-B839B61C0CFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A712B8FA-3577-4AAA-8EF0-B839B61C0CFA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40D87648-6BA0-47BD-AD9E-D71F8BA4C22D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40D87648-6BA0-47BD-AD9E-D71F8BA4C22D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40D87648-6BA0-47BD-AD9E-D71F8BA4C22D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40D87648-6BA0-47BD-AD9E-D71F8BA4C22D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
